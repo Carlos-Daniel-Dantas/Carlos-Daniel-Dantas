@@ -53,3 +53,6 @@ Me chamo Carlos Daniel. Atualmente sou estudante de Tecnologia da Informação n
     alt="GitHub Streak" 
   />
 </p>
+
+---
+
