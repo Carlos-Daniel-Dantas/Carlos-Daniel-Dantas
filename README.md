@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://i.postimg.cc/5tdRLY49/2.png" width="1000" alt="Banner" />
+  <img src="https://i.postimg.cc/5tdRLY49/2.png" width="600" alt="Banner" />
   <br><br>
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=F1F1F1&center=true&vCenter=true&random=false&width=524&lines=%E2%8A%B9+Welcome+to+my+profile!+%CB%99%E1%B5%95%CB%99+%E2%8A%B9+" alt="Typing SVG">
@@ -8,11 +8,15 @@
 
 
 
----
+<img align="right" alt="Animação" width="250" src="https://i.postimg.cc/BvdgKd4V/2.gif">
 
-<img align="right" alt="Animação" width="280" src="https://i.postimg.cc/BvdgKd4V/2.gif">
+### About me
 
-Me chamo Carlos Daniel. Atualmente sou estudante de Tecnologia da Informação no SENAI, com foco em desenvolvimento web e mobile. Venho construindo projetos práticos com React Native, JavaScript, Python, TypeScript e bancos de dados SQL, além de ter experiência com edição de vídeo no Vegas Pro.
+- 👋 Olá! Me chamo **Carlos Daniel**
+- 🎓 Formado em **Desenvolvimento de Sistemas pelo SENAI**
+- 💻 Foco em **desenvolvimento web e mobile**
+- 🚀 Construindo projetos práticos com **React Native, TypeScript, JavaScript, Python e SQL**
+- 🎬 Experiência com **edição de vídeo no Vegas Pro**
 
 <br clear="right"/>
 
