@@ -20,9 +20,13 @@ Me chamo Carlos Daniel. Atualmente sou estudante de Tecnologia da Informação n
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=FF00F6&color:FFF)](https://www.linkedin.com/in/seu-perfil/)
 -->
 
-## 💻Habilidades técnicas:
 
+#
+
+<h3 align="left">Habilidades técnicas:</h3>
+  
 <div data-importer="techs" align="center">
+
   <img src="https://skillicons.dev/icons?i=py" height="60" alt="python logo" />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=js" height="60" alt="javascript logo" />
@@ -41,31 +45,16 @@ Me chamo Carlos Daniel. Atualmente sou estudante de Tecnologia da Informação n
   <img width="12" />
   <img src="https://img.shields.io/badge/VEGAS%20Pro-1C1E26?style=for-the-badge&logo=sony&logoColor=white" height="32" alt="VEGAS Pro" />
 </div>
-<br/>
-<br/>
 
+#
 <h3 align="left">GitHub Stats</h3>
 
-<p>
+<p align="left">
   <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats-two-omega-43.vercel.app/api?username=Carlos-Daniel-Dantas&show_icons=true&locale=pt-br&commits_year=2026&hide=contribs&cache_seconds=21600&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff&custom_title=My%20GitHub%20Statistics"
-  />
-
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats-two-omega-43.vercel.app/api/top-langs/?username=Carlos-Daniel-Dantas&layout=compact&custom_title=Stack&langs_count=8&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff" 
+    height="180" 
+    src="https://streak-stats.demolab.com?user=Carlos-Daniel-Dantas&theme=dark&background=000000&border=FFFFFF&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=CCCCCC" 
+    alt="GitHub Streak" 
   />
 
 </p>
 
-<picture align="center">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Carlos-Daniel-Dantas/Carlos-Daniel-Dantas/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Carlos-Daniel-Dantas/Carlos-Daniel-Dantas/output/github-contribution-grid-snake-dark.svg">
-  <img align="center" alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Carlos-Daniel-Dantas/Carlos-Daniel-Dantas/output/github-contribution-grid-snake.svg">
-</picture>
