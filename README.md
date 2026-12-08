@@ -10,7 +10,6 @@
 
 Me chamo Carlos Daniel. Atualmente sou estudante de Tecnologia da Informação no SENAI, com foco em desenvolvimento web e mobile. Venho construindo projetos práticos com React Native, JavaScript, Python, TypeScript e bancos de dados SQL, além de ter experiência com edição de vídeo no Vegas Pro.
 
-<br clear="right"/>
 
 ---
 
@@ -22,7 +21,7 @@ Me chamo Carlos Daniel. Atualmente sou estudante de Tecnologia da Informação n
 
 <h3 align="left">Habilidades técnicas:</h3>
 
-<div data-importer="techs" align="left">
+<div data-importer="techs" align="center">
   <img src="https://skillicons.dev/icons?i=py" height="50" alt="python logo" />
   <img width="8" />
   <img src="https://skillicons.dev/icons?i=js" height="50" alt="javascript logo" />
