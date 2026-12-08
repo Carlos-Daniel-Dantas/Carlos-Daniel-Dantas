@@ -48,19 +48,19 @@
 <div align="center">
   <p>
     <img 
-      width="30%" 
+      width="35%" 
       src="https://streak-stats.demolab.com?user=Carlos-Daniel-Dantas&theme=dark&background=000000&border=FFFFFF&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=CCCCCC" 
       alt="GitHub Streak" 
     />
     <img 
-      width="30%" 
+      width="35%" 
       src="https://github-readme-stats-fast.vercel.app/api?username=Carlos-Daniel-Dantas&show_icons=true&bg_color=000000&border_color=FFFFFF&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF" 
       alt="GitHub Stats" 
     />
   </p>
   <p>
     <img 
-      width="30%" 
+      width="35%" 
       src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Carlos-Daniel-Dantas&layout=compact&bg_color=000000&border_color=FFFFFF&title_color=FFFFFF&text_color=FFFFFF" 
       alt="Top Languages" 
     />
