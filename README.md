@@ -48,7 +48,7 @@
 <div align="center">
   <p>
     <img 
-      width="35%" 
+      width="37%" 
       src="https://streak-stats.demolab.com?user=Carlos-Daniel-Dantas&theme=dark&background=000000&border=FFFFFF&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=CCCCCC" 
       alt="GitHub Streak" 
     />
