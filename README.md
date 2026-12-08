@@ -1,12 +1,11 @@
 <div align="center">
-  <img src="https://i.postimg.cc/5tdRLY49/2.png" width="600" alt="Banner" />
+  <img src="https://i.postimg.cc/8CfZfGJX/44.png" width="630" alt="Banner" />
   <br><br>
+  
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=F1F1F1&center=true&vCenter=true&random=false&width=524&lines=%E2%8A%B9+Welcome+to+my+profile!+%CB%99%E1%B5%95%CB%99+%E2%8A%B9+" alt="Typing SVG">
   </a>
 </div>
-
-
 
 <img align="right" alt="Animação" width="250" src="https://i.postimg.cc/BvdgKd4V/2.gif">
 
@@ -21,14 +20,7 @@
 <br clear="right"/>
 
 ---
-
-<h3 align="left">Connect with me!</h3>
-
-[![GitHub](https://img.shields.io/badge/-GitHub-000?style=for-the-badge&logo=github&logoColor=FF00F6&color:FFF)](https://github.com/Carlos-Daniel-Dantas)
-
----
-
-<h3 align="left">Skills</h3>
+<h3 align="center">Skills</h3>
 
 <div data-importer="techs" align="center">
   <img src="https://skillicons.dev/icons?i=py" height="50" alt="python logo" />
@@ -51,13 +43,28 @@
 </div>
 
 ---
+<h3 align="center">GitHub Stats</h3>
 
-<h3 align="left">GitHub Stats</h3>
+<div align="center">
+  <p>
+    <img 
+      height="175" 
+      src="https://streak-stats.demolab.com?user=Carlos-Daniel-Dantas&theme=dark&background=000000&border=FFFFFF&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=CCCCCC" 
+      alt="GitHub Streak" 
+    />
+    <img 
+      height="175" 
+      src="https://github-readme-stats-fast.vercel.app/api?username=Carlos-Daniel-Dantas&show_icons=true&bg_color=000000&border_color=FFFFFF&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF" 
+      alt="GitHub Stats" 
+    />
+  </p>
+  <p>
+    <img 
+      height="175" 
+      src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Carlos-Daniel-Dantas&layout=compact&bg_color=000000&border_color=FFFFFF&title_color=FFFFFF&text_color=FFFFFF" 
+      alt="Top Languages" 
+    />
+  </p>
+</div>
 
-<p align="left">
-  <img 
-    height="180" 
-    src="https://streak-stats.demolab.com?user=Carlos-Daniel-Dantas&theme=dark&background=000000&border=FFFFFF&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=CCCCCC" 
-    alt="GitHub Streak" 
-  />
-</p>
+
