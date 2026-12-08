@@ -6,10 +6,11 @@
 
 ---
 
-<img align="right" alt="Naruto" width="280" src="./naruto.gif">
+<img align="right" alt="Animação" width="280" src="https://i.postimg.cc/BvdgKd4V/2.gif">
 
 Me chamo Carlos Daniel. Atualmente sou estudante de Tecnologia da Informação no SENAI, com foco em desenvolvimento web e mobile. Venho construindo projetos práticos com React Native, JavaScript, Python, TypeScript e bancos de dados SQL, além de ter experiência com edição de vídeo no Vegas Pro.
 
+<br clear="right"/>
 
 ---
 
@@ -19,7 +20,7 @@ Me chamo Carlos Daniel. Atualmente sou estudante de Tecnologia da Informação n
 
 ---
 
-<h3 align="left">Habilidades técnicas:</h3>
+<h3 align="left">Skills</h3>
 
 <div data-importer="techs" align="center">
   <img src="https://skillicons.dev/icons?i=py" height="50" alt="python logo" />
@@ -52,6 +53,3 @@ Me chamo Carlos Daniel. Atualmente sou estudante de Tecnologia da Informação n
     alt="GitHub Streak" 
   />
 </p>
-
----
-
