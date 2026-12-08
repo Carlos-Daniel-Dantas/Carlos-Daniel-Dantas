@@ -21,13 +21,14 @@
 
 ---
 <h3 align="center">Skills</h3>
-
 <div data-importer="techs" align="center">
   <img src="https://skillicons.dev/icons?i=py" height="50" alt="python logo" />
   <img width="8" />
   <img src="https://skillicons.dev/icons?i=js" height="50" alt="javascript logo" />
   <img width="8" />
   <img src="https://skillicons.dev/icons?i=ts" height="50" alt="typescript logo" />
+  <img width="8" />
+  <img src="https://skillicons.dev/icons?i=nodejs" height="50" alt="nodejs logo" />
   <img width="8" />
   <img src="https://skillicons.dev/icons?i=html" height="50" alt="html logo" />
   <img width="8" />
@@ -39,7 +40,9 @@
   <img width="8" />
   <img src="https://skillicons.dev/icons?i=react" height="50" alt="react native logo" />
   <img width="8" />
-  <img src="https://img.shields.io/badge/VEGAS%20Pro-1C1E26?style=for-the-badge&logo=sony&logoColor=white" height="30" alt="VEGAS Pro" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" height="38" alt="Node.js" />
+  <img width="8" />
+  <img src="https://img.shields.io/badge/VEGAS_Pro-0078D7?style=for-the-badge&logo=vegas&logoColor=white" height="38" alt="VEGAS Pro" />
 </div>
 
 ---
